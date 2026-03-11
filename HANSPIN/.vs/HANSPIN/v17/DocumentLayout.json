@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|d:\\hanscnc\\\u626B\u7801\u67AA\\v1.0.8\\v1.0.8\\hanspin\\autoupdownplateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:autoupdownplateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\autoupdownplateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:autoupdownplateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\pindrillcreateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:pindrillcreateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\settingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:settingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\pindrillcreateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:pindrillcreateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\passwordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:passwordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\settingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AEC15D-34FA-4ACF-8074-4E51D7698858}|HANSPIN.csproj|solutionrelative:settingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 157,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PINDrillCreateForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\PINDrillCreateForm.cs",
+              "RelativeDocumentMoniker": "PINDrillCreateForm.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\PINDrillCreateForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "PINDrillCreateForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T03:37:12.433Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PasswordForm.cs",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\PasswordForm.cs",
+              "RelativeDocumentMoniker": "PasswordForm.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\PasswordForm.cs",
+              "RelativeToolTip": "PasswordForm.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:15:43.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SettingConfig.cs",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\SettingConfig.cs",
+              "RelativeDocumentMoniker": "SettingConfig.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\SettingConfig.cs",
+              "RelativeToolTip": "SettingConfig.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAIwOgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:02:04.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutoUpDownPlateForm.cs",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\AutoUpDownPlateForm.cs",
+              "RelativeDocumentMoniker": "AutoUpDownPlateForm.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\AutoUpDownPlateForm.cs*",
+              "RelativeToolTip": "AutoUpDownPlateForm.cs*",
+              "ViewState": "AgIAAOEIAAAAAAAAAAAowLsIAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:06:09.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AutoUpDownPlateForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\AutoUpDownPlateForm.cs",
+              "RelativeDocumentMoniker": "AutoUpDownPlateForm.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\AutoUpDownPlateForm.cs [\u8BBE\u8BA1]*",
+              "RelativeToolTip": "AutoUpDownPlateForm.cs [\u8BBE\u8BA1]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:06:05.903Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PINDrillCreateForm.cs",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\PINDrillCreateForm.cs",
+              "RelativeDocumentMoniker": "PINDrillCreateForm.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\PINDrillCreateForm.cs",
+              "RelativeToolTip": "PINDrillCreateForm.cs",
+              "ViewState": "AgIAAKwGAAAAAAAAAAApwKkGAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T09:39:58.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "Properties\\Settings.Designer.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "Properties\\Settings.Designer.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAD4v0oBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:02:30.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SettingForm.cs",
+              "DocumentMoniker": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\SettingForm.cs",
+              "RelativeDocumentMoniker": "SettingForm.cs",
+              "ToolTip": "D:\\HansCNC\\\u626B\u7801\u67AA\\V1.0.8\\V1.0.8\\HANSPIN\\SettingForm.cs",
+              "RelativeToolTip": "SettingForm.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAD4vwkBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:07:32.157Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 243,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

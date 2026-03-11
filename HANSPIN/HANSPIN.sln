@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.33403.129
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HANSPIN", "HANSPIN.csproj", "{63AEC15D-34FA-4ACF-8074-4E51D7698858}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "HANS_TAOPIN", "..\HANS_TAOPIN\HANS_TAOPIN.vdproj", "{A4830146-1A91-4856-869A-A5500B1827CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63AEC15D-34FA-4ACF-8074-4E51D7698858}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63AEC15D-34FA-4ACF-8074-4E51D7698858}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63AEC15D-34FA-4ACF-8074-4E51D7698858}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63AEC15D-34FA-4ACF-8074-4E51D7698858}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4830146-1A91-4856-869A-A5500B1827CB}.Debug|Any CPU.ActiveCfg = Debug
+		{A4830146-1A91-4856-869A-A5500B1827CB}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FA493D13-7A52-4A95-9520-59780EF32720}
+	EndGlobalSection
+EndGlobal
